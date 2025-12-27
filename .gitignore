@@ -1,0 +1,34 @@
+# 虚拟环境
+.venv/
+
+# IDE配置
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# 日志文件
+logs/
+*.log
+
+# 数据库文件
+*.db
+*.sqlite3
+
+# 临时文件
+*.pyc
+__pycache__/
+
+# 模型文件（只保留压缩包，排除模型文件）
+models/buffalo_l/*.onnx
+!models/buffalo_l/*.rar
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
